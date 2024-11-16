@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+[[Команда проекта|Команда]]
